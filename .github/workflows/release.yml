@@ -30,7 +30,7 @@ jobs:
       run: npm run test
 
     - name: Create lib archive
-      run: zip -r lib.zip src index* CHANGELOG.md LICENSE package-lock.json package.json README.md schema*
+      run: zip -r lib.zip src index* CHANGELOG.md LICENSE package.json README.md schema*
 
     - name: Upload production artifacts
       run: |
